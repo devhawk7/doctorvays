@@ -9,26 +9,26 @@ export default function Technology() {
   const t = translations[lang];
 
   return (
-    <section id="technology" className="py-20 md:py-32 px-6 md:px-12 bg-slate-950/10">
-      <div className="max-w-[1400px] mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-          <div className="order-2 lg:order-1 text-white">
-            <p className="text-[11px] tracking-luxe uppercase text-gold mb-5">{t.technology.label}</p>
-            <h2 className="font-heading text-3xl md:text-5xl leading-[1.1] text-white mb-6 text-balance">{t.technology.title}</h2>
-            <p className="text-white/70 leading-relaxed mb-8">{t.technology.subtitle}</p>
+    <section id="technology" className="py-24 md:py-40 px-6 md:px-12 bg-[var(--bg-secondary)]">
+      <div className="container-luxury">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+          <div className="order-2 lg:order-1">
+            <p className="text-caption mb-6 text-[var(--accent-gold)]">{t.technology.label}</p>
+            <h2 className="heading-2 mb-8 text-[var(--text-primary)] text-balance">{t.technology.title}</h2>
+            <p className="text-body mb-10 text-[var(--text-secondary)]">{t.technology.subtitle}</p>
             <button
               onClick={() => openConsultation()}
-              className="button-glass"
+              className="btn-primary"
             >
               {t.technology.cta}
             </button>
           </div>
           <div className="order-1 lg:order-2">
-            <div className="aspect-[4/3] overflow-hidden">
+            <div className="aspect-[4/3] overflow-hidden border border-[var(--border-color)] hover:border-[var(--accent-gold)] transition-all duration-500">
               <img
                 src="https://media.base44.com/images/public/6a46aa1730456f972c58e1f6/761dc8c85_generated_image.png"
                 alt={t.technology.title}
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
               />
             </div>
           </div>

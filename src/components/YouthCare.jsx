@@ -7,22 +7,22 @@ export default function YouthCare() {
   const t = translations[lang];
 
   return (
-    <section className="py-20 md:py-32 px-6 md:px-12 bg-slate-950/10">
-      <div className="max-w-[1400px] mx-auto">
-        <div className="text-center mb-14">
-          <p className="text-[11px] tracking-wide-luxe uppercase text-navy mb-3">{t.youthCare.label}</p>
-          <h2 className="font-heading text-3xl md:text-5xl text-navy leading-[1.1] text-balance">
+    <section className="py-24 md:py-40 px-6 md:px-12 bg-[var(--bg-secondary)]">
+      <div className="container-luxury">
+        <div className="text-center mb-20">
+          <p className="text-caption mb-6 text-[var(--accent-gold)]">{t.youthCare.label}</p>
+          <h2 className="heading-2 text-[var(--text-primary)] leading-[1.1] text-balance mb-6">
             {t.youthCare.title}
           </h2>
-          <p className="text-obsidian/60 max-w-2xl mx-auto mt-4">{t.youthCare.subtitle}</p>
+          <p className="text-body max-w-2xl mx-auto text-[var(--text-secondary)]">{t.youthCare.subtitle}</p>
         </div>
 
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-8 md:grid-cols-3">
           {t.youthCare.cards.map((card, index) => (
-            <div key={index} className="rounded-[2rem] border border-white/10 p-8 glass-card">
-              <p className="text-[10px] tracking-wide-luxe uppercase text-gold mb-4">{card.label}</p>
-              <h3 className="font-heading text-xl text-white mb-3">{card.title}</h3>
-              <p className="text-sm text-white/70 leading-relaxed">{card.description}</p>
+            <div key={index} className="card-premium">
+              <p className="text-caption mb-4 text-[var(--accent-gold)]">{card.label}</p>
+              <h3 className="font-serif text-xl font-semibold text-[var(--text-primary)] mb-3">{card.title}</h3>
+              <p className="text-sm text-[var(--text-secondary)] leading-relaxed">{card.description}</p>
             </div>
           ))}
         </div>

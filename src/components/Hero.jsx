@@ -11,44 +11,45 @@ export default function Hero() {
   const t = translations[lang];
 
   return (
-    <section className="relative isolate min-h-screen overflow-hidden bg-[#1F1D1B]">
+    <section className="relative isolate min-h-screen overflow-hidden bg-[var(--bg-primary)] pt-24">
       <motion.div
         className="absolute inset-0"
-        initial={{ scale: 1.05, opacity: 0.9 }}
-        animate={{ scale: 1, opacity: 1 }}
-        transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
+        initial={{ scale: 1.08, opacity: 0.6 }}
+        animate={{ scale: 1, opacity: 0.4 }}
+        transition={{ duration: 1.4, ease: [0.16, 1, 0.3, 1] }}
       >
         <img
           src="https://media.base44.com/images/public/6a46aa1730456f972c58e1f6/2e8a78f45_generated_image.png"
           alt="Doctor Vays Clinic"
           className="h-full w-full object-cover"
         />
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(217,181,109,0.12),transparent_30%),linear-gradient(90deg,rgba(0,0,0,0.46)_0%,rgba(0,0,0,0.18)_45%,rgba(0,0,0,0.82)_100%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(135deg,rgba(245,243,240,0.92)_0%,rgba(245,243,240,0.85)_50%,rgba(245,243,240,0.78)_100%)]" />
       </motion.div>
 
-      <div className="relative z-10 flex min-h-screen items-center">
-        <div className="mx-auto flex w-full max-w-[1440px] items-center justify-end px-6 py-24 sm:px-8 md:px-10 lg:px-12">
+      <div className="relative z-10 flex min-h-screen items-center justify-start">
+        <div className="mx-auto w-full max-w-7xl px-6 py-24 sm:px-8 lg:px-12">
           <motion.div
-            initial={{ opacity: 0, y: 24 }}
+            initial={{ opacity: 0, y: 32 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
-            className="w-full max-w-[620px] rounded-[32px] border border-[rgba(255,255,255,0.22)] bg-[rgba(255,255,255,0.10)] p-8 shadow-[0_24px_80px_rgba(0,0,0,0.35)] backdrop-blur-[18px] sm:p-10 lg:p-14"
+            transition={{ duration: 0.9, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
+            className="max-w-2xl"
           >
-            <p className="mb-5 text-[11px] font-semibold uppercase tracking-[0.32em] text-[rgba(255,255,255,0.72)]">
+            <p className="mb-6 text-xs font-semibold uppercase tracking-widest text-[var(--accent-gold)]">
               {t.hero.bannerLabel}
             </p>
-            <h1 className="font-playfair text-[42px] leading-[0.95] text-[#D9B56D] sm:text-[56px] lg:text-[72px]">
-              <span className="block">Премиальный</span>
-              <span className="block">уход для</span>
-              <span className="block">вашего здоровья</span>
+            <h1 className="heading-1 mb-6 text-[var(--text-primary)]">
+              Premium Care for Your Health
             </h1>
-            <div className="mt-8 flex flex-wrap items-center gap-4">
-              <button onClick={() => openConsultation()} className="glass-button">
+            <p className="text-body mb-8 max-w-xl text-[var(--text-secondary)]">
+              Experience world-class medical treatment with personalized attention and cutting-edge technology. Your wellness is our priority.
+            </p>
+            <div className="flex flex-wrap items-center gap-4">
+              <button onClick={() => openConsultation()} className="btn-primary">
                 {t.hero.cta}
               </button>
-              <div className="hidden rounded-full border border-[rgba(255,255,255,0.16)] bg-[rgba(255,255,255,0.10)] px-5 py-3 text-[10px] font-medium uppercase tracking-[0.24em] text-[rgba(255,255,255,0.76)] backdrop-blur-[16px] md:inline-flex">
-                Premium care
-              </div>
+              <button className="btn-secondary">
+                Learn More
+              </button>
             </div>
           </motion.div>
         </div>
@@ -57,14 +58,16 @@ export default function Hero() {
       <motion.div
         initial={{ opacity: 0, y: 10 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.75, delay: 0.25 }}
-        className="absolute bottom-8 right-8 z-10 flex items-center gap-3 md:bottom-10 md:right-10"
+        transition={{ duration: 0.8, delay: 0.3 }}
+        className="absolute bottom-8 left-1/2 z-10 -translate-x-1/2 transform"
       >
-        <span className="text-[10px] font-semibold uppercase tracking-[0.34em] text-[rgba(255,255,255,0.72)]">
-          {t.hero.scroll}
-        </span>
-        <div className="flex h-10 w-10 items-center justify-center rounded-full border border-[rgba(255,255,255,0.25)] bg-[rgba(255,255,255,0.10)] shadow-[0_10px_30px_rgba(0,0,0,0.2)] backdrop-blur-[12px] animate-float">
-          <ArrowRight className="h-4 w-4 rotate-90 text-[#E8CF93]" />
+        <div className="flex flex-col items-center gap-3">
+          <span className="text-xs font-semibold uppercase tracking-widest text-[var(--text-tertiary)]">
+            {t.hero.scroll}
+          </span>
+          <div className="flex h-8 w-8 items-center justify-center border border-[var(--accent-gold)]">
+            <ArrowRight className="h-3 w-3 rotate-90 text-[var(--accent-gold)]" />
+          </div>
         </div>
       </motion.div>
     </section>

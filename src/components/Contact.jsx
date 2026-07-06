@@ -16,27 +16,27 @@ export default function Contact() {
   ];
 
   return (
-    <section id="contact" className="py-20 md:py-32 px-6 md:px-12 bg-navy text-white">
-      <div className="max-w-[1400px] mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+    <section id="contact" className="py-24 md:py-40 px-6 md:px-12 bg-[var(--accent-navy)] text-white">
+      <div className="container-luxury">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
           <div>
-            <p className="text-[11px] tracking-luxe uppercase text-greige mb-5">{t.nav.resources}</p>
-            <h2 className="font-heading text-3xl md:text-5xl leading-[1.1] mb-10 text-balance">{t.doctors.title}</h2>
-            <div className="space-y-6">
+            <p className="text-caption mb-6 text-[var(--accent-gold)]">{t.nav.resources}</p>
+            <h2 className="heading-2 mb-12 text-balance text-white">{t.doctors.title}</h2>
+            <div className="space-y-8">
               {items.map((item, i) => (
-                <div key={i} className="border-b border-white/10 pb-5">
-                  <p className="text-[10px] tracking-wide-luxe uppercase text-greige mb-2">{item.label}</p>
-                  <p className="text-lg font-light">{item.value}</p>
+                <div key={i} className="border-b border-white/15 pb-6">
+                  <p className="text-xs uppercase tracking-widest text-[var(--accent-gold)] mb-2">{item.label}</p>
+                  <p className="text-lg font-light text-white/90">{item.value}</p>
                 </div>
               ))}
             </div>
           </div>
 
-          <div className="flex flex-col items-start lg:items-end justify-center gap-8">
-            <p className="text-xl md:text-2xl font-heading font-light max-w-md text-balance lg:text-right">{t.about.title}</p>
+          <div className="flex flex-col items-start lg:items-end justify-center gap-10">
+            <p className="text-2xl md:text-3xl font-serif font-light max-w-md text-balance lg:text-right text-white/90">{t.about.title}</p>
             <button
               onClick={() => openConsultation()}
-              className="button-glass"
+              className="btn-gold"
             >
               {t.hero.cta}
             </button>
